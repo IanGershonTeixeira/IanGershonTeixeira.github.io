@@ -45,7 +45,7 @@ h2{margin:0 0 23px;font-size:31px;font-weight:600;letter-spacing:-.012em;line-he
 h3{margin:0 0 7px;font-size:20px;font-weight:600}
 p{margin:0 0 16px}
 .section-intro{max-width:810px;color:#404c59}
-.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:27px;margin-top:27px}
+.research-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:27px;margin-top:27px}
 .research-item{padding-top:17px;border-top:2px solid #aeb9c4}
 .research-item p{color:#475361;font-size:16px;line-height:1.55}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
